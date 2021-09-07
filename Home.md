@@ -1,2 +1,2 @@
-Welcome to the New-Day-Academy wiki!
+Welcome to the SP-101 wiki!
 This Wiki will serve as the syllabus and curriculum storage center. We suggest you start [here](https://github.com/J-Computer-Solutions-LLC/New-Day-Academy/wiki/Getting-Started) if you are new to the curriculum.
